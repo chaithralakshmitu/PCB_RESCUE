@@ -1,0 +1,17 @@
+path: C:/Users/Chaithralakshmi/Downloads/PCB_RESCUE/dataset/processed/pcb_detection
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 8
+
+names:
+  0: IC
+  1: LED
+  2: capacitor
+  3: connector
+  4: diode
+  5: potentiometer
+  6: resistor
+  7: transistor
