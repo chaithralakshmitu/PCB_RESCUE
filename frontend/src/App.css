@@ -624,6 +624,12 @@ input {
   margin-top: 18px;
 }
 
+.metrics-heading {
+  margin: 24px 0 0;
+  color: #1f2937;
+  font-size: 15px;
+}
+
 .pipeline-metrics div {
   background: #f8fafc;
   border-radius: 8px;

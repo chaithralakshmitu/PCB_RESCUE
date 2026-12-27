@@ -9,6 +9,11 @@ from scipy.optimize import linear_sum_assignment
 from pathlib import Path
 from ultralytics import YOLO
 
+try:
+    from .evaluation_metrics import calculate_evaluation_metrics
+except ImportError:
+    from evaluation_metrics import calculate_evaluation_metrics
+
 
 # ==========================================
 # 1. FILE PATHS AND SETTINGS
@@ -29,6 +34,7 @@ DISPLACEMENT_THRESHOLD = 0.03
 MATCH_THRESHOLD = 0.12
 GNN_VERIFICATION_THRESHOLD = 0.55
 GNN_MAX_ERROR = 0.12
+DETECTION_CONFIDENCE_THRESHOLD = 0.25
 
 CLASS_NAMES = {
     0: "IC",
@@ -197,7 +203,7 @@ def detect_components(model, image):
 
     result = model(
         image,
-        conf=0.25
+        conf=DETECTION_CONFIDENCE_THRESHOLD
     )[0]
 
     detections = []
@@ -507,6 +513,12 @@ def evaluate_pipeline(report, detections):
         detections
     )
 
+    evaluation_metrics = calculate_evaluation_metrics(
+        reference_count,
+        len(detections),
+        matched_count
+    )
+
     return {
         "reference_components": reference_count,
         "detected_components": len(detections),
@@ -532,7 +544,8 @@ def evaluate_pipeline(report, detections):
             verified / reference_count
             if reference_count
             else 0.0
-        )
+        ),
+        **evaluation_metrics
     }
 
 

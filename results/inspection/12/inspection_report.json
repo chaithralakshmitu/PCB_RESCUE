@@ -1,0 +1,926 @@
+[
+    {
+        "component": 1,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "NORMAL",
+        "observed_position": [
+            0.1672067920366923,
+            0.2851112445195516
+        ],
+        "reference_position": [
+            0.16720333695411682,
+            0.2851034998893738
+        ],
+        "displacement": 8.480382785865354e-06,
+        "gnn_estimated_position": [
+            0.18948262929916382,
+            0.27839788794517517
+        ],
+        "verification_confidence": 0.8665447146140923,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 2,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.729582945505778,
+            0.5325980504353841
+        ],
+        "reference_position": [
+            0.7295615673065186,
+            0.5318513512611389
+        ],
+        "displacement": 0.0007470051433705294,
+        "gnn_estimated_position": [
+            0.740794837474823,
+            0.5267106294631958
+        ],
+        "verification_confidence": 0.8778887316353687,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 3,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.2713340679804484,
+            0.30917075475056965
+        ],
+        "reference_position": [
+            0.2714063227176666,
+            0.30891022086143494
+        ],
+        "displacement": 0.000270367628310299,
+        "gnn_estimated_position": [
+            0.28820300102233887,
+            0.3014034926891327
+        ],
+        "verification_confidence": 0.853167221346667,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 4,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.42750999132792156,
+            0.30715654691060384
+        ],
+        "reference_position": [
+            0.42754876613616943,
+            0.30705469846725464
+        ],
+        "displacement": 0.00010897977412032045,
+        "gnn_estimated_position": [
+            0.4364985525608063,
+            0.30415958166122437
+        ],
+        "verification_confidence": 0.8763526165401394,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 5,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.27054466406504313,
+            0.42797382672627765
+        ],
+        "reference_position": [
+            0.27044862508773804,
+            0.4276455342769623
+        ],
+        "displacement": 0.00034205177596278145,
+        "gnn_estimated_position": [
+            0.2974156141281128,
+            0.41229239106178284
+        ],
+        "verification_confidence": 0.7975667572068361,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 6,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.17555662790934246,
+            0.8585618654886882
+        ],
+        "reference_position": [
+            0.17552784085273743,
+            0.8585756421089172
+        ],
+        "displacement": 3.191378844507096e-05,
+        "gnn_estimated_position": [
+            0.218051478266716,
+            0.8491742014884949
+        ],
+        "verification_confidence": 0.7607355492751595,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 7,
+        "class_id": 3,
+        "class_name": "Connector",
+        "status": "NORMAL",
+        "observed_position": [
+            0.9114193598429362,
+            0.7525432268778484
+        ],
+        "reference_position": [
+            0.9115261435508728,
+            0.752663254737854
+        ],
+        "displacement": 0.0001606531900032589,
+        "gnn_estimated_position": [
+            0.9136764407157898,
+            0.7496011257171631
+        ],
+        "verification_confidence": 0.8657504671507464,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 8,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.2927772839864095,
+            0.6851645151774088
+        ],
+        "reference_position": [
+            0.2926534116268158,
+            0.6850968599319458
+        ],
+        "displacement": 0.0001411438759209132,
+        "gnn_estimated_position": [
+            0.30229273438453674,
+            0.6689260005950928
+        ],
+        "verification_confidence": 0.8242247476474941,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 9,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.08508317470550537,
+            0.5051530679066976
+        ],
+        "reference_position": [
+            0.08512178063392639,
+            0.5051870346069336
+        ],
+        "displacement": 5.142134220509238e-05,
+        "gnn_estimated_position": [
+            0.09078991413116455,
+            0.5014958381652832
+        ],
+        "verification_confidence": 0.8524079232715864,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 10,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.055666454633076984,
+            0.2625349442164103
+        ],
+        "reference_position": [
+            0.05483313277363777,
+            0.2614099979400635
+        ],
+        "displacement": 0.0013999748019467597,
+        "gnn_estimated_position": [
+            0.07329371571540833,
+            0.2633739709854126
+        ],
+        "verification_confidence": 0.8211712294783926,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 11,
+        "class_id": 1,
+        "class_name": "LED",
+        "status": "NORMAL",
+        "observed_position": [
+            0.7660084406534831,
+            0.39459559122721355
+        ],
+        "reference_position": [
+            0.7663472890853882,
+            0.3949023187160492
+        ],
+        "displacement": 0.0004570558086404584,
+        "gnn_estimated_position": [
+            0.7770344018936157,
+            0.40045130252838135
+        ],
+        "verification_confidence": 0.7901838423015141,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 12,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.17908819119135538,
+            0.05349839329719543
+        ],
+        "reference_position": [
+            0.1790875792503357,
+            0.05357145145535469
+        ],
+        "displacement": 7.30607209479529e-05,
+        "gnn_estimated_position": [
+            0.17676538228988647,
+            0.05489645525813103
+        ],
+        "verification_confidence": 0.8617431560559705,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 13,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "POTENTIALLY DISPLACED",
+        "observed_position": [
+            0.8311106046040853,
+            0.2745686610539754
+        ],
+        "reference_position": [
+            0.7489108443260193,
+            0.22106614708900452
+        ],
+        "displacement": 0.09807813003082501,
+        "gnn_estimated_position": [
+            0.7631100416183472,
+            0.23487798869609833
+        ],
+        "verification_confidence": 0.5619344998973843,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 14,
+        "class_id": 3,
+        "class_name": "Connector",
+        "status": "NORMAL",
+        "observed_position": [
+            0.8999548594156901,
+            0.3783925215403239
+        ],
+        "reference_position": [
+            0.8990729451179504,
+            0.3770507574081421
+        ],
+        "displacement": 0.001605647475309312,
+        "gnn_estimated_position": [
+            0.9086039662361145,
+            0.37908971309661865
+        ],
+        "verification_confidence": 0.8530062217766978,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 15,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "NORMAL",
+        "observed_position": [
+            0.08724302649497986,
+            0.42195932070414227
+        ],
+        "reference_position": [
+            0.08724157512187958,
+            0.42173662781715393
+        ],
+        "displacement": 0.00022269761650964745,
+        "gnn_estimated_position": [
+            0.10010557621717453,
+            0.4053042531013489
+        ],
+        "verification_confidence": 0.7350589519349928,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 16,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.18584381739298503,
+            0.17978617350260417
+        ],
+        "reference_position": [
+            0.18610535562038422,
+            0.17982831597328186
+        ],
+        "displacement": 0.0002649117442204653,
+        "gnn_estimated_position": [
+            0.20678187906742096,
+            0.17947028577327728
+        ],
+        "verification_confidence": 0.7271508745342168,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 17,
+        "class_id": 1,
+        "class_name": "LED",
+        "status": "NORMAL",
+        "observed_position": [
+            0.7725274085998535,
+            0.8179574966430664
+        ],
+        "reference_position": [
+            0.7725726366043091,
+            0.8179469704627991
+        ],
+        "displacement": 4.643676192475844e-05,
+        "gnn_estimated_position": [
+            0.7736879587173462,
+            0.8140183687210083
+        ],
+        "verification_confidence": 0.7443637772193581,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 18,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "NORMAL",
+        "observed_position": [
+            0.4111302375793457,
+            0.23768325646718344
+        ],
+        "reference_position": [
+            0.4110732078552246,
+            0.237631693482399
+        ],
+        "displacement": 7.688387889023662e-05,
+        "gnn_estimated_position": [
+            0.4143063426017761,
+            0.23640146851539612
+        ],
+        "verification_confidence": 0.7733478315841447,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 19,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.5549482345581055,
+            0.29536768595377605
+        ],
+        "reference_position": [
+            0.5543902516365051,
+            0.2955417037010193
+        ],
+        "displacement": 0.0005844887656347977,
+        "gnn_estimated_position": [
+            0.5653901696205139,
+            0.2859220504760742
+        ],
+        "verification_confidence": 0.6801741177755936,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 20,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.877558708190918,
+            0.16812581221262615
+        ],
+        "reference_position": [
+            0.8778015971183777,
+            0.1679946631193161
+        ],
+        "displacement": 0.0002760346278251699,
+        "gnn_estimated_position": [
+            0.86839759349823,
+            0.17182719707489014
+        ],
+        "verification_confidence": 0.6550976669374897,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 21,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "NORMAL",
+        "observed_position": [
+            0.24417745272318522,
+            0.582277774810791
+        ],
+        "reference_position": [
+            0.24411213397979736,
+            0.5822346806526184
+        ],
+        "displacement": 7.8253720080101e-05,
+        "gnn_estimated_position": [
+            0.2672085464000702,
+            0.5654314756393433
+        ],
+        "verification_confidence": 0.6174201609897408,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 22,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.5539727528889974,
+            0.24749279022216797
+        ],
+        "reference_position": [
+            0.5540075898170471,
+            0.247559055685997
+        ],
+        "displacement": 7.486469964155332e-05,
+        "gnn_estimated_position": [
+            0.5641937255859375,
+            0.24799959361553192
+        ],
+        "verification_confidence": 0.6678604180246455,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 23,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.6280659357706706,
+            0.7982594490051269
+        ],
+        "reference_position": [
+            0.628390371799469,
+            0.7983354330062866
+        ],
+        "displacement": 0.00033321510352129894,
+        "gnn_estimated_position": [
+            0.6290279626846313,
+            0.8019211292266846
+        ],
+        "verification_confidence": 0.7006657341418925,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 24,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.48210407892862955,
+            0.24897003173828125
+        ],
+        "reference_position": [
+            0.4821629822254181,
+            0.24851323664188385
+        ],
+        "displacement": 0.00046057720141716565,
+        "gnn_estimated_position": [
+            0.46958068013191223,
+            0.24544623494148254
+        ],
+        "verification_confidence": 0.6322203947520368,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 25,
+        "class_id": 4,
+        "class_name": "Diode",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.9230836629867554,
+            0.5630872845649719
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 26,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.18628579378128052,
+            0.39966943860054016
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 27,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.7868285497029622,
+            0.1404836376508077
+        ],
+        "reference_position": [
+            0.7878717184066772,
+            0.13812361657619476
+        ],
+        "displacement": 0.0025802907621095147,
+        "gnn_estimated_position": [
+            0.8063990473747253,
+            0.14841535687446594
+        ],
+        "verification_confidence": 0.6395957709725224,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 28,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.6258828043937683,
+            0.2650970220565796
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 29,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.06873997300863266,
+            0.6480548977851868
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 30,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.25819623470306396,
+            0.2008628398180008
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 31,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.1511019915342331,
+            0.7639873027801514
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 32,
+        "class_id": 7,
+        "class_name": "Transistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.6256813406944275,
+            0.7447035908699036
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 33,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.1449032574892044,
+            0.7516865134239197
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 34,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "NORMAL",
+        "observed_position": [
+            0.6347044626871745,
+            0.3081322352091471
+        ],
+        "reference_position": [
+            0.6325327157974243,
+            0.30774813890457153
+        ],
+        "displacement": 0.0022054510931617272,
+        "gnn_estimated_position": [
+            0.6123696565628052,
+            0.30518639087677
+        ],
+        "verification_confidence": 0.6929113062397402,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 35,
+        "class_id": 7,
+        "class_name": "Transistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.6413123607635498,
+            0.7364022135734558
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 36,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.34658846259117126,
+            0.23853474855422974
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 37,
+        "class_id": 7,
+        "class_name": "Transistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.8030687570571899,
+            0.7093547582626343
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 38,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.12610763311386108,
+            0.202885240316391
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 39,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.12637557089328766,
+            0.180643692612648
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 40,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.8284340500831604,
+            0.4876081347465515
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 41,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.2797704041004181,
+            0.5347773432731628
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 42,
+        "class_id": 1,
+        "class_name": "LED",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.8832247853279114,
+            0.2635873556137085
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 43,
+        "class_id": 0,
+        "class_name": "IC",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.6263637542724609,
+            0.7484405040740967
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 44,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.664641261100769,
+            0.67498779296875
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 45,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.13647408783435822,
+            0.7555134892463684
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 46,
+        "class_id": 4,
+        "class_name": "Diode",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.6316163539886475,
+            0.3072027564048767
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 47,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "NORMAL",
+        "observed_position": [
+            0.8766885757446289,
+            0.19324004650115967
+        ],
+        "reference_position": [
+            0.8795157074928284,
+            0.1940203458070755
+        ],
+        "displacement": 0.002932838374082385,
+        "gnn_estimated_position": [
+            0.90345299243927,
+            0.22603526711463928
+        ],
+        "verification_confidence": 0.5557094220587565,
+        "verification_status": "VERIFIED",
+        "verification_reason": "Detection and GNN position estimates agree."
+    },
+    {
+        "component": 48,
+        "class_id": 2,
+        "class_name": "Capacitor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.033274322748184204,
+            0.4218853712081909
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    },
+    {
+        "component": 49,
+        "class_id": 6,
+        "class_name": "Resistor",
+        "status": "POSSIBLY MISSING",
+        "reference_position": [
+            0.19867059588432312,
+            0.5089049339294434
+        ],
+        "observed_position": null,
+        "displacement": null,
+        "verification_status": "MANUAL REVIEW",
+        "verification_confidence": 0.0,
+        "verification_reason": "No reliable test detection was matched."
+    }
+]

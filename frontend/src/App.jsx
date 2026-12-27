@@ -166,6 +166,9 @@ function App() {
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState("");
 
+  const formatPercent = (value) =>
+    `${((Number(value) || 0) * 100).toFixed(1)}%`;
+
   async function loadHistory() {
     try {
       const response = await axios.get(`${API}/history`);
@@ -531,14 +534,27 @@ function App() {
               src={`${inspectionImage}?t=${inspectionVersion}`}
               alt="Annotated PCB inspection result" />
             {pipelineMetrics && (
-              <div className="pipeline-metrics">
-                <div><span>Match rate</span><strong>{(pipelineMetrics.match_rate * 100).toFixed(1)}%</strong></div>
-                <div><span>Matched</span><strong>{pipelineMetrics.matched_components}/{pipelineMetrics.reference_components}</strong></div>
-                <div><span>Mean displacement</span><strong>{pipelineMetrics.mean_displacement.toFixed(4)}</strong></div>
-                <div><span>GNN mean error</span><strong>{pipelineMetrics.gnn_mean_error.toFixed(4)}</strong></div>
-                <div><span>Verified</span><strong>{pipelineMetrics.verified_components}/{pipelineMetrics.reference_components}</strong></div>
-                <div><span>Manual review</span><strong>{pipelineMetrics.manual_review_components}</strong></div>
-              </div>
+              <>
+                <h3 className="metrics-heading">Evaluation Metrics</h3>
+                <div className="pipeline-metrics">
+                  <div><span>Accuracy</span><strong>{formatPercent(pipelineMetrics.accuracy)}</strong></div>
+                  <div><span>Precision</span><strong>{formatPercent(pipelineMetrics.precision)}</strong></div>
+                  <div><span>Recall</span><strong>{formatPercent(pipelineMetrics.recall)}</strong></div>
+                  <div><span>F1 score</span><strong>{formatPercent(pipelineMetrics.f1_score)}</strong></div>
+                  <div><span>True positives</span><strong>{pipelineMetrics.true_positive ?? 0}</strong></div>
+                  <div><span>False positives</span><strong>{pipelineMetrics.false_positive ?? 0}</strong></div>
+                  <div><span>False negatives</span><strong>{pipelineMetrics.false_negative ?? 0}</strong></div>
+                  <div><span>True negatives</span><strong>{pipelineMetrics.true_negative ?? 0}</strong></div>
+                  <div><span>False discovery rate</span><strong>{formatPercent(pipelineMetrics.false_discovery_rate)}</strong></div>
+                  <div><span>False-negative rate</span><strong>{formatPercent(pipelineMetrics.false_negative_rate)}</strong></div>
+                  <div><span>Match rate</span><strong>{formatPercent(pipelineMetrics.match_rate)}</strong></div>
+                  <div><span>Matched</span><strong>{pipelineMetrics.matched_components}/{pipelineMetrics.reference_components}</strong></div>
+                  <div><span>Mean displacement</span><strong>{Number(pipelineMetrics.mean_displacement || 0).toFixed(4)}</strong></div>
+                  <div><span>GNN mean error</span><strong>{Number(pipelineMetrics.gnn_mean_error || 0).toFixed(4)}</strong></div>
+                  <div><span>Verified</span><strong>{pipelineMetrics.verified_components}/{pipelineMetrics.reference_components}</strong></div>
+                  <div><span>Manual review</span><strong>{pipelineMetrics.manual_review_components}</strong></div>
+                </div>
+              </>
             )}
           </section>
         )}
